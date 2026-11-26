@@ -2,22 +2,24 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DsdKaV2a9omOUTiRwtAhIILxUPCHn2Bqzg6mLaKr80M='; style-src 'sha256-+x69D4DtEBDwAqnkNjCsQDObXkzx+epy7BLg2cNKD64='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DsdKaV2a9omOUTiRwtAhIILxUPCHn2Bqzg6mLaKr80M='; style-src 'sha256-uUvfTyCAqmkAELnjP1RKBIlEKO0V1B5rcXWuZigZ/3g='; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1a18" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#009a44" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#00833a" media="(prefers-color-scheme: dark)">
 <title>Arbeitszeit-Rechner</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏱</text></svg>">
 <style>
 :root {
-  --bg: #f6f3ee; --card: #ffffff; --text: #222; --muted: #7a756d;
-  --line: #e4dfd6; --accent: #2f7d62; --plus: #2f7d62; --minus: #c0452b;
+  --brand: #009a44; --on-brand: #ffffff;
+  --bg: #f1f4f2; --card: #ffffff; --text: #1d1d1b; --muted: #676d69;
+  --line: #dbe2dd; --accent: #009a44; --plus: #007a36; --minus: #c8102e;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1b1a18; --card: #262522; --text: #eee; --muted: #9a958c;
-    --line: #3a3833; --accent: #5cc29b; --plus: #5cc29b; --minus: #f07a5f;
+    --brand: #00833a; --on-brand: #ffffff;
+    --bg: #111513; --card: #1b201d; --text: #ececec; --muted: #9aa39d;
+    --line: #2f3631; --accent: #3cc37a; --plus: #3cc37a; --minus: #ff6b7d;
   }
 }
 * { box-sizing: border-box; }
@@ -27,7 +29,10 @@ body {
   display: flex; justify-content: center; padding: 24px 16px;
 }
 main { width: 100%; max-width: 380px; }
-h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 16px; }
+h1 {
+  font-size: 1.15rem; font-weight: 600; margin: 0 0 16px; padding: 14px 16px;
+  background: var(--brand); color: var(--on-brand); border-radius: 14px;
+}
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 label { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 4px; }
 .field { margin-bottom: 14px; }
